@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**Nipunhaz/nipunhaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi there, I'm Nipun 👋</h1> <h3 align="center">Software Engineering Student | Web Developer</h3> <p align="center"> 🎓 Currently studying Software Engineering<br/> 💻 Building things with the web, one project at a time<br/> 🌱 Always learning something new </p>
+🚀 About Me
+🎓 Studying Software Engineering at NSBM Green University
+🔭 I'm currently working on client-facing web development projects
+🌱 I'm learning more about full-stack development and software quality
+💡 I enjoy turning ideas into working applications
+📫 Feel free to reach out and collaborate!
+🛠️ Tech Stack
+<p align="center"> <img src="https://skillicons.dev/icons?i=html,css,js,react,java,python,git,github,vscode,tailwind" /> </p>
 
-Here are some ideas to get you started:
+Languages: HTML · CSS · JavaScript · Python · Java
+Frameworks/Libraries: React
+Tools: Git & GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 GitHub Stats
+<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical" /> </p>
+📫 Connect with Me
+<p align="center"> <!-- Add your links below, remove any you don't want --> <a href="mailto:your-email@example.com">📧 Email</a> · <a href="https://linkedin.com/in/your-linkedin">💼 LinkedIn</a> · <a href="https://github.com/YOUR_USERNAME">🐙 GitHub</a> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blueviolet&style=flat" /> </p>
