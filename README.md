@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<h1 align="center">Hi there, I'm Nipun 👋</h1> <h3 align="center">Software Engineering Student | Web Developer</h3> <p align="center"> 🎓 Currently studying Software Engineering<br/> 💻 Building things with the web, one project at a time<br/> 🌱 Always learning something new </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%20there,%20I'm%20Nipun%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn" /> <h3 align="center">Software Engineering Student | Web Developer</h3> <p align="center"> 🎓 Currently studying Software Engineering<br/> 💻 Building things with the web, one project at a time<br/> 🌱 Always learning something new </p>
 🚀 About Me
 🎓 Studying Software Engineering at NSBM Green University
 🔭 I'm currently working on client-facing web development projects
