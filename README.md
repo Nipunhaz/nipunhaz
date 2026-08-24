@@ -13,18 +13,26 @@ Languages: HTML · CSS · JavaScript · Python · Java
 Frameworks/Libraries: React
 Tools: Git & GitHub, VS Code
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nipunhaz&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nipunhaz&layout=compact&theme=tokyonight)
-
-## 📊 GitHub Analytics
+### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nipunhaz&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nipunhaz&show_icons=true&theme=radical" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nipunhaz&layout=compact&theme=radical" />
 </p>
 
+---
+
+### 📫 Connect with Me
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nipunhaz&layout=compact&theme=tokyonight&hide_border=true" />
+  <!-- Add your links below, remove any you don't want -->
+  <a href="mailto:your-email@example.com">📧 Email</a> ·
+  <a href="https://linkedin.com/in/your-linkedin">💼 LinkedIn</a> ·
+  <a href="https://github.com/Nipunhaz">🐙 GitHub</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blueviolet&style=flat" />
 </p>
